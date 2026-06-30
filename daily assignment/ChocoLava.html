@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sweet Bakery</title>
+    <link rel="stylesheet" href="ChocoLava.css">
+</head>
+<body>
+
+
+<header>
+    <h1>🎂Engineering Bakery Wala</h1>
+    <nav>
+        <a href="bakery.html"  target="_blank">Home</a>
+        <a href="menu.html"  target="_blank">Menu</a>
+        <a href="about.html"  target="_blank">About</a>
+        <a href="contact.html"  target="_blank">Contact</a>
+    </nav>
+</header>
+
+
+<div class="container mt-5 p-4 bg-light rounded">
+
+    <h2>Place Your Order</h2>
+
+    <div class="card-container">
+            <div class="card">
+                <img src="https://www.crowdedkitchen.com/wp-content/uploads/2026/02/Chocolate-Lava-Cakes-11.jpg" alt="Cake">
+                <h3>Choco Lava</h3>
+                <p>₹200</p>
+            </div>
+    </div>
+    <br>
+
+    <input type="text" id="name" class="form-control" placeholder="Enter Name">
+
+    <input type="tel" id="phone" class="form-control" placeholder="Enter Phone Number">
+
+    <input type="email" id="email" class="form-control" placeholder="Enter Email">
+
+    <input type="text" id="address" class="form-control" placeholder="Enter Address">
+
+    <input type="date" id="date" class="form-control">
+
+    <textarea id="order" class="form-control" rows="4" placeholder="Enter Product Name"></textarea>
+
+    <button type="button" class="btn btn-success" onclick="gotowhatsapp()">
+        Place Order on WhatsApp
+    </button>
+
+</div>
+
+<footer>
+    <p>© 2026 Sweet Bakery | Contact Page</p>
+</footer>
+
+<script>
+function gotowhatsapp() {
+
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var email = document.getElementById("email").value;
+    var address = document.getElementById("address").value;
+    var date = document.getElementById("date").value;
+    var order = document.getElementById("order").value;
+
+    var url = "https://wa.me/919325255214?text="
+        + "Name: " + name + "%0a"
+        + "Phone: " + phone + "%0a"
+        + "Email: " + email + "%0a"
+        + "Address: " + address + "%0a"
+        + "Date: " + date + "%0a"
+        + "Order: " + order;
+
+    window.open(url, "_blank");
+}
+</script>
+
+
+</body>
+</html>
